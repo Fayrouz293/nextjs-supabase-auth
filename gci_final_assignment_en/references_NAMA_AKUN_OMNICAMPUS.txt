@@ -1,0 +1,45 @@
+REFERENCES (match the tags [1]-[9] on the slides)
+All links accessed 30 November 2026.
+Verification status: the market and regulatory figures in [3]-[8] come from web-search results. The source pages
+(bisnis.com, kontan.co.id, ojk.go.id, speakerdeck.com) could not be opened directly from the working environment,
+so the values are not yet checked against the original documents. Please open the links before submitting.
+
+[1] Kaggle. Home Credit Default Risk (competition). https://www.kaggle.com/c/home-credit-default-risk
+[2] ikiri_DS. Home Credit Default Risk - 2nd place solutions (Kaggle Meetup Tokyo, 2018).
+    https://speakerdeck.com/hoxomaxwell/home-credit-default-risk-2nd-place-solutions
+    (ideas: reconstructing the interest rate from the annuity, and identifying repeat applicants; the implementation in the notebook is written independently)
+[3] Bisnis.com. 42 multifinance firms with NPF above 5% in July 2026.
+    https://finansial.bisnis.com/read/20260914/89/2004040/hati-hati-42-multifinance-catat-risiko-kredit-macet-di-atas-5-pada-juli-2026
+    Kontan. https://keuangan.kontan.co.id/news/per-juli-2026-ojk-catat-42-perusahaan-multifinance-punya-npf-gross-di-atas-5
+    Kontan (NPF Jan 2026). https://keuangan.kontan.co.id/news/kredit-macet-multifinance-naik-ke-272-di-2026-ojk-minta-perusahaan-perketat-risiko
+[4] Bisnis.com. Multifinance receivables IDR 513.19 trillion, May 2026.
+    https://finansial.bisnis.com/read/20260707/89/1986229/kredit-multifinance-naik-171-jadi-rp51319-triliun-per-mei-2026
+[5] Bisnis.com. Fintech lending IDR 106.48 trillion, TWP90 5.36% (Sep 2026).
+    https://finansial.bisnis.com/read/20261105/563/2018798/kredit-pinjol-capai-rp10648-triliun-per-september-2026-twp90-tembus-536
+    Kontan. https://keuangan.kontan.co.id/news/pembiayaan-fintech-lending-tumbuh-1702-per-september-2026-twp90-tembus-536
+    Bisnis.com (94 licensed operators, Jul 2026).
+    https://finansial.bisnis.com/read/20260704/563/1985499/daftar-94-pinjol-resmi-ojk-per-juli-2026-jangan-pinjam-dari-perusahaan-ilegal
+[6] Law No. 27 of 2022 on Personal Data Protection.
+    https://jdih.kemenkeu.go.id/download/46c17b53-4a45-411c-9b76-c6799e5769fc/UU_Nomor_27_Tahun_2022%20Perlindungan%20Data%20Pribadi.pdf
+    Bisnis.com (GR 33/2026, per press coverage).
+    https://teknologi.bisnis.com/read/20260901/84/2000533/uu-pdp-perusahaan-pelanggar-bisa-didenda-2-dari-pendapatan-ini-mekanismenya
+[7] OJK. Tata Kelola Kecerdasan Artifisial Perbankan Indonesia (launched 29 April 2025).
+    https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Tata-Kelola-Kecerdasan-Artifisial-Perbankan-Indonesia.aspx
+    Katadata (OJK on credit scoring in fintech lending, August 2026).
+    https://katadata.co.id/digital/fintech/6a799a069faa3/ai-mulai-masuk-pindar-ojk-ingatkan-risiko-manipulasi-identitas
+[8] World Bank. Global Findex; Indonesia account-ownership series (49.5% in 2017; the 2024 figure was NOT VERIFIED).
+    https://www.indexmundi.com/facts/indonesia/account-ownership
+    https://www.worldbank.org/en/publication/globalfindex/report
+[9] Chen & Guestrin (2016) XGBoost, arXiv:1603.02754
+    Prokhorenkova et al. (2018) CatBoost, arXiv:1706.09516
+    Ke et al. (2017) LightGBM, NeurIPS 2017
+    Akiba et al. (2019) Optuna, arXiv:1907.10902
+    Holzmueller et al. (2024) RealMLP, arXiv:2407.04491
+    (arXiv identifiers written from the author's knowledge and not re-opened; no link is given for LightGBM because it was not verified)
+
+DISCLOSURE OF GENERATIVE AI USE
+Generative AI was used to discuss the proposal, write the impact-analysis scripts and notebook cells, draw the charts and draft the slides.
+All model results come from the author's own notebook and CSV files; market figures come from the web-search results listed above.
+Chat history URLs:
+- https://claude.ai/share/ec89c429-e586-4f31-95c2-d48d888220cd
+- https://claude.ai/code/session_0123FKwJjXdEVtw2Koq6gigr
