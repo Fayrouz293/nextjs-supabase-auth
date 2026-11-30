@@ -1,0 +1,10 @@
+[1] https://www.kaggle.com/c/home-credit-default-risk
+[2] https://speakerdeck.com/hoxomaxwell/home-credit-default-risk-2nd-place-solutions
+[3] https://finansial.bisnis.com/read/20260914/89/2004040/hati-hati-42-multifinance-catat-risiko-kredit-macet-di-atas-5-pada-juli-2026 ; https://keuangan.kontan.co.id/news/per-juli-2026-ojk-catat-42-perusahaan-multifinance-punya-npf-gross-di-atas-5 ; https://keuangan.kontan.co.id/news/kredit-macet-multifinance-naik-ke-272-di-2026-ojk-minta-perusahaan-perketat-risiko
+[4] https://finansial.bisnis.com/read/20260707/89/1986229/kredit-multifinance-naik-171-jadi-rp51319-triliun-per-mei-2026
+[5] https://finansial.bisnis.com/read/20261105/563/2018798/kredit-pinjol-capai-rp10648-triliun-per-september-2026-twp90-tembus-536 ; https://keuangan.kontan.co.id/news/pembiayaan-fintech-lending-tumbuh-1702-per-september-2026-twp90-tembus-536 ; https://finansial.bisnis.com/read/20260704/563/1985499/daftar-94-pinjol-resmi-ojk-per-juli-2026-jangan-pinjam-dari-perusahaan-ilegal
+[6] https://jdih.kemenkeu.go.id/download/46c17b53-4a45-411c-9b76-c6799e5769fc/UU_Nomor_27_Tahun_2022%20Perlindungan%20Data%20Pribadi.pdf ; https://teknologi.bisnis.com/read/20260901/84/2000533/uu-pdp-perusahaan-pelanggar-bisa-didenda-2-dari-pendapatan-ini-mekanismenya
+[7] https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Tata-Kelola-Kecerdasan-Artifisial-Perbankan-Indonesia.aspx ; https://katadata.co.id/digital/fintech/6a799a069faa3/ai-mulai-masuk-pindar-ojk-ingatkan-risiko-manipulasi-identitas
+[8] https://www.indexmundi.com/facts/indonesia/account-ownership ; https://www.worldbank.org/en/publication/globalfindex/report
+[9] XGBoost arXiv:1603.02754; CatBoost arXiv:1706.09516; LightGBM NeurIPS 2017; Optuna arXiv:1907.10902; RealMLP arXiv:2407.04491
+AI chat: https://claude.ai/share/ec89c429-e586-4f31-95c2-d48d888220cd ; https://claude.ai/code/session_0123FKwJjXdEVtw2Koq6gigr
